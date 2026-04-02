@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<FlowPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="character_counter.CharacterCounterController">
+   <children>
+      <VBox prefHeight="380.0" prefWidth="580.0">
+         <children>
+            <TextArea fx:id="messageTextArea" minHeight="-Infinity" prefHeight="250.0" prefWidth="560.0">
+               <VBox.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </VBox.margin>
+            </TextArea>
+            <HBox prefHeight="100.0" prefWidth="300.0">
+               <children>
+                  <Label prefWidth="100.0" text="Enter Character:">
+                     <HBox.margin>
+                        <Insets right="10.0" />
+                     </HBox.margin>
+                  </Label>
+                  <TextField fx:id="characterTextField" prefWidth="150.0" />
+                  <Separator opacity="0.0" prefWidth="250.0" />
+                  <Button fx:id="countButton" alignment="TOP_RIGHT" mnemonicParsing="false" onAction="#onCountButtonClick" text="Count" textAlignment="CENTER">
+                     <HBox.margin>
+                        <Insets />
+                     </HBox.margin>
+                  </Button>
+               </children>
+               <VBox.margin>
+                  <Insets left="10.0" right="10.0" top="10.0" />
+               </VBox.margin>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Label prefWidth="100.0" text="Count:">
+                     <HBox.margin>
+                        <Insets right="10.0" />
+                     </HBox.margin>
+                  </Label>
+                  <Label fx:id="countLabel" alignment="CENTER" prefWidth="150.0" text="0" />
+               </children>
+               <VBox.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" />
+               </VBox.margin>
+            </HBox>
+         </children>
+         <FlowPane.margin>
+            <Insets left="10.0" right="10.0" top="10.0" />
+         </FlowPane.margin>
+      </VBox>
+   </children>
+</FlowPane>
